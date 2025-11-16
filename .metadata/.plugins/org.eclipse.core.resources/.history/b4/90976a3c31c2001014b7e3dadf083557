@@ -1,0 +1,10 @@
+package net.javaguides.sms.service.impl;
+
+import net.javaguides.sms.service.StudentService;
+
+// Service layer implementation for StudentService
+// For loose coupling and better maintainability
+//impl is for implementation classes
+public class StudentServiceImpl implements StudentService {
+
+}

@@ -1,0 +1,9 @@
+package net.javaguides.sms.controller;
+
+import org.springframework.stereotype.Controller;
+
+@Controller // to specify this class is a controller component
+//to make class spring mvc to handle http requests
+public class StudentController {
+
+}
